@@ -50,8 +50,8 @@
     .contact a:hover{color:var(--accent)}
 
     .toolbar{display:flex; gap:10px; margin:16px 0}
-    .btn{border:1px solid var(--line); background:var(--bg); padding:8px 12px; border-radius:10px; cursor:pointer}
-    .btn:hover{border-color:var(--accent)}
+    .btn{border:1px solid var(--line); background:var(--card); color:var(--text);padding:8px 12px; border-radius:10px; cursor:pointer; font:inherit;}
+    .btn:hover{border-color:var(--accent); color:var(--accent)}
 
     footer{margin:24px 0; color:var(--muted); font-size:12px; text-align:center}
 
@@ -60,10 +60,11 @@
     /* Print */
     @media print{
       .wrap{margin:0; padding:0}
-      header, aside, main{border:0}
+      header, aside, main{border:0; background:#fff}
       .toolbar{display:none}
-      body{background:white}
-      a{color:inherit; text-decoration:none}
+      body{background:#fff; color:#000}
+      h1,h2,h3,p,li,div,span,a{color:#000 !important}
+      a{text-decoration:none}
     }
   </style>
   <script>
@@ -97,11 +98,12 @@
     <div class="grid" role="main">
       <aside>
         <section class="contact">
-          <h2>Contacto</h2>
-          <ul class="list">
-            <li><strong>Celular:</strong> <a href="tel:+573113617622">+57 311 361 7622</a></li>
-            <li><strong>Correo:</strong> <a href="mailto:angela.suarez@ucaldas.edu.co">angela.suarez@ucaldas.edu.co</a></li>
-            
+        <h2>Contacto</h2>
+    <ul class="list">
+        <li><strong>Celular:</strong> <a href="tel:+573113617622">+57 311 361 7622</a></li>
+        <li><strong>Correo:</strong> <a href="mailto:anggi914@gmail.com">anggi914@gmail.com</a></li>
+        <li><strong>Correo alterno:</strong> <a href="mailto:angela.suarez@ucaldas.edu.co">angela.suarez@ucaldas.edu.co</a></li>
+    </ul>
         </section>
 
         <section>
@@ -221,14 +223,14 @@
   </div>
 
   <!-- Datos estructurados opcionales -->
+   <!-- Datos estructurados opcionales -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Angela Andrea Suarez Arango",
     "jobTitle": "Ingeniera de Sistemas y Docente",
-    "email": "mailto:anggi914@gmail.com",
-    "email": "mailto:angela.suarez@ucaldas.edu.co",
+    "email": ["mailto:anggi914@gmail.com", "mailto:angela.suarez@ucaldas.edu.co"],
     "telephone": "+57-311-361-7622",
     "address": {
       "@type": "PostalAddress",
@@ -245,5 +247,3 @@
 </body>
 </html>
 
-</body>
-</html>
